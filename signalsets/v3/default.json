@@ -465,7 +465,7 @@
   "signals": [
     {"id": "Q7_BAT_V_PRE19", "path": "Battery", "fmt": { "len": 16, "max": 1310, "div": 50, "unit": "volts" }, "name": "Battery voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "105A"}, "freq": 5, "filter": { "from": 2019 }, "dbgfilter": { "years": [2020], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "105A"}, "freq": 5, "filter": { "from": 2019 }, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "Q7_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 1310, "div": 50, "unit": "volts" }, "name": "Battery voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},

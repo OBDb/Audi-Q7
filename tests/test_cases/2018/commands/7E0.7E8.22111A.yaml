@@ -7,5 +7,5 @@ test_cases:
     Q7_PQ35_FUEL_FLOW: 2.55
   response: 7E80562111A00FF
 - expected_values:
-    Q7_PQ35_FUEL_FLOW: 69.53
-  response: 7E80562111A1B29
+    Q7_PQ35_FUEL_FLOW: 72.1
+  response: 7E80562111A1C2A

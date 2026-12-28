@@ -10,8 +10,8 @@ test_cases:
     Q7_ODO_7E1_2: 112640
   response: 7E90662103D01B800
 - expected_values:
-    Q7_ODO_7E1_2: 114176
-  response: 7E90662103D01BE00
+    Q7_ODO_7E1_2: 114432
+  response: 7E90662103D01BF00
 - expected_values:
     Q7_ODO_7E1_2: null
   response: 7E90662103DFFFFFF

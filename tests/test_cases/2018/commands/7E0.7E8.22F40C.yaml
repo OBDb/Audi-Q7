@@ -7,5 +7,5 @@ test_cases:
     Q7_RPM: 703.5
   response: 7E80562F40C0AFE
 - expected_values:
-    Q7_RPM: 3802
-  response: 7E80562F40C3B68
+    Q7_RPM: 3952
+  response: 7E80562F40C3DC0
